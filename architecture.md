@@ -12,7 +12,9 @@ Triggers keep watch on a particular resource, such as file size or time, and emi
  * **periodtrigger.js**: a trigger which fires periodically
  * **thresholdtrigger.js**: a trigger which fires once a file reaches a certain size
 
-Trigger adapters know how to wire triggers to the rotating file stream. For example, calling "rotate" on the rotating file stream when the trigger fires the "rotate" event.
+**triggeradapter.js**
+
+Trigger adapters know how to wire triggers to the rotating file stream. For example, calling "rotate" on the rotating file stream when the trigger fires the "rotate" event. These components don't know the specifics of triggers, just the general interface. Ideally, all triggers should be able to be handled with a single trigger adapter class that doesn't haven't to inspect the individual triggers.
 
 **index.js**
 
